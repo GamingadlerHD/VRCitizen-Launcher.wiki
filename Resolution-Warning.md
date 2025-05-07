@@ -1,0 +1,1 @@
+Resolution Warning - Means your Monitor is smaller than the VR target size
