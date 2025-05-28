@@ -53,6 +53,4 @@ If you are still having issues:
 
 ---
 
-Need help? Visit the official VorpX or Star Citizen forums for community support.
-
-Let me know if you'd like a downloadable version or if you'd like me to incorporate your screenshots directly into the file!
+Need help? Visit the VRCitizen Discord for community support.
