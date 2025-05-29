@@ -12,6 +12,7 @@ To find out if you need the Hook Helper:
 2. If you see the following window:
 
 ![image](https://github.com/user-attachments/assets/33e8ba13-ddc9-4dd9-932a-c72911c3fc5b)
+
 3. This means you need to install the Hook Helper.
 
 ---
